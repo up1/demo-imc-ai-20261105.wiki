@@ -16,6 +16,7 @@ node -v
 
 ### 1. สร้าง folder req สำหรับเก็บ requirement
 * Mockup UI => code.html
+  * Use [Google Stitch](https://stitch.withgoogle.com/)
 * flow01.md => requirement
 
 ไฟล์ flow01.md
