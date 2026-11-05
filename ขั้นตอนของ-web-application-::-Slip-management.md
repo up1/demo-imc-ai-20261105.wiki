@@ -1,0 +1,46 @@
+# ขั้นตอนของ web application :: Slip management
+
+## ตัวอย่างของ project
+* https://github.com/up1/demo-imc-ai-20261105/tree/main/demo-web
+
+## Tools
+* VSCode + Github Copilot Chat
+* [NodeJS](https://nodejs.org/en)
+
+Check nodejs
+```
+node -v
+```
+
+## ขั้นตอนการสร้าง
+
+### 1. สร้าง folder req สำหรับเก็บ requirement
+* Mockup UI => code.html
+* flow02.md => requirement
+
+### 2. สร้่าง Agent Skills ชื่อ `web-developer` ใน Github Copilot Chat
+* ./.github/skills/web-developer/SKILL.md
+```
+---
+name: web-developer
+description: Web developer skill is a skill that allows you to create web applications using various technologies and frameworks. It involves designing, developing, testing, and deploying web applications that meet the requirements and specifications of the users.
+---
+
+## Workflow of web developer
+1. Analyze the requirements and specifications of the web application.
+   1.1 Mockup User Interface (UI) and User Experience (UX) designs from folder `@req`
+2. Implement web ui follow from technologies stack and project structure and best practices.
+   2.1 Design ui components from mockup ui and implement them in the project structure.
+   2.2 Create plan and work-brekdown before implement the ui components.
+3. Test the web application to ensure it meets the requirements and specifications.
+   3.1 Test UI web application
+   3.2 Check layout, theme, colors of the web application with mockup ui in html file with playwright-mcp.
+   3.2 If test failed, go back to step 2 and fix the issues.
+
+
+## Technologies stack
+1. NodeJS 21+
+2. Web framework with ExpressJS 5+ https://expressjs.com/
+3. HTML template with EJS 3+ https://ejs.co/
+
+```
