@@ -86,3 +86,19 @@ npm i express ejs
 ```
 /web-developer check user interface of web with mockup ui in file @req/code.html
 ```
+
+### 5. Run web app
+
+Windows
+```
+$cd web
+$set ANTHROPIC_API_KEY=xxxx
+$npm start
+```
+
+MacOS
+```
+$cd web
+$export ANTHROPIC_API_KEY=xxxx
+$npm start
+```
