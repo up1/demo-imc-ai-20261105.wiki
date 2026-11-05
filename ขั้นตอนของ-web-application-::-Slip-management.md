@@ -75,7 +75,7 @@ npm i express ejs
 ```
 
 ถ้า UI ไม่ตรงตาม Mockup UI ให้ทำการแก้ไขด้วย
-* ติดตั้ง playwright MCP
+* ติดตั้ง [Playwright MCP](https://playwright.dev/docs/getting-started-mcp)
 
 ทำการสร้างใหม่ด้วย prompt เดิม
 ```
