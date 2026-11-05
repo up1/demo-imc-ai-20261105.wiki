@@ -44,3 +44,29 @@ description: Web developer skill is a skill that allows you to create web applic
 3. HTML template with EJS 3+ https://ejs.co/
 
 ```
+
+### 3. สร้าง folder web สำหรับเก็บ code ของระบบงาน
+
+ทำการ initial project ดังนี้
+```
+cd web
+npm i express ejs
+```
+
+### 4. ทำการสร้างระบบงานด้วย  `web-developer` skill
+```
+/web-developer
+```
+
+ถ้า UI ไม่ตรงตาม Mockup UI ให้ทำการแก้ไขด้วย
+* ติดตั้ง playwright MCP
+
+ทำการสร้างใหม่ด้วย prompt เดิม
+```
+/web-developer
+```
+
+และตรวจสอบ UI ด้วย
+```
+/web-developer check user interface of web with mockup ui in file @req/code.html
+```
